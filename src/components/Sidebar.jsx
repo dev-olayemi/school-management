@@ -13,31 +13,31 @@ const Sidebar = () => {
         <ul className="space-y-2">
           <li>
             <a href="/academics" className="flex items-center text-white bg-secondary-500 rounded-lg p-2">
-              <span className="mr-3">📚</span>
+              <span className="mr-3 text-secondary-400">📚</span>
               Academics
             </a>
           </li>
           <li>
-            <a href="/students" className="flex items-center text-primary-100 hover:bg-primary-800 rounded-lg p-2">
-              <span className="mr-3">👥</span>
+            <a href="/students" className="flex items-center text-white hover:bg-primary-800 rounded-lg p-2">
+              <span className="mr-3 text-secondary-400">👥</span>
               Students
             </a>
           </li>
           <li>
-            <a href="/fees" className="flex items-center text-primary-100 hover:bg-primary-800 rounded-lg p-2">
-              <span className="mr-3">💰</span>
+            <a href="/fees" className="flex items-center text-white hover:bg-primary-800 rounded-lg p-2">
+              <span className="mr-3 text-secondary-400">💰</span>
               Fees
             </a>
           </li>
           <li>
-            <a href="/reports" className="flex items-center text-primary-100 hover:bg-primary-800 rounded-lg p-2">
-              <span className="mr-3">📊</span>
+            <a href="/reports" className="flex items-center text-white hover:bg-primary-800 rounded-lg p-2">
+              <span className="mr-3 text-secondary-400">📊</span>
               Reports
             </a>
           </li>
           <li>
-            <a href="/settings" className="flex items-center text-primary-100 hover:bg-primary-800 rounded-lg p-2">
-              <span className="mr-3">⚙️</span>
+            <a href="/settings" className="flex items-center text-white hover:bg-primary-800 rounded-lg p-2">
+              <span className="mr-3 text-secondary-400">⚙️</span>
               Settings
             </a>
           </li>

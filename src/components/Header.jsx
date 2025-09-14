@@ -14,14 +14,14 @@ const Header = () => {
         <input
           type="text"
           placeholder="Search..."
-          className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500"
+          className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary-500"
         />
       </div>
 
       {/* Actions */}
       <div className="flex items-center space-x-4">
         {/* Notifications */}
-        <button className="relative p-2 text-gray-600 hover:text-primary-900">
+        <button className="relative p-2 text-gray-600 hover:text-secondary-700">
           <span className="text-xl">🔔</span>
           <span className="absolute -top-1 -right-1 bg-red-500 text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">3</span>
         </button>
